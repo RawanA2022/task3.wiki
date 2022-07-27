@@ -181,7 +181,8 @@ This will detect **blue** color and publish the x,y coordinates to /direction to
 This will subscribe to /direction topic and execute motion by using Moveit move group
 
 **We can’t visualize the pick and place actions in gazebo**
- my work## ****
+  
+# my work
 ![image](https://user-images.githubusercontent.com/109149730/181361260-c5bb9e43-a449-47d0-812b-893a6615ce0e.png)
 ![image](https://user-images.githubusercontent.com/109149730/181362348-1ea96efc-f9bc-4996-8588-288815a104d9.png)
 ![image](https://user-images.githubusercontent.com/109149730/181362498-f62eb6d3-893b-4dff-b4f6-bf68af5d600a.png)
